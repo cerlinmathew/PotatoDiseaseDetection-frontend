@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import axios from "axios";
-import bg from "./bg.png";
+import bg from "./assets/image/bg.png";
 
 interface PredictionResult {
   class: string;
@@ -53,7 +53,7 @@ function App() {
       <div className="absolute inset-0 bg-black/70"></div>
 
       {/* Main Card */}
-      <div className="relative backdrop-blur-lg bg-white/70 p-10 rounded-2xl shadow-xl text-center w-[420px]">
+      <div className="relative backdrop-blur-lg bg-white/70 p-10 rounded-2xl shadow-xl text-center w-105">
 
         {/* Title */}
         <div className="flex items-center justify-center gap-3 mb-8">
