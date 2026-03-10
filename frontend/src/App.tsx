@@ -47,12 +47,9 @@ function App() {
   return (
     <div
       className="min-h-screen flex items-center justify-center bg-cover bg-center relative"
-      style={{ backgroundImage: `url(${bg})` }}
-    >
-      {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black/70"></div>
+      style={{ backgroundImage: `url(${bg})` }}>
 
-      {/* Main Card */}
+      <div className="absolute inset-0 bg-black/70"></div>
       <div className="relative backdrop-blur-lg bg-white/70 p-10 rounded-2xl shadow-xl text-center w-105">
 
         {/* Title */}
@@ -77,14 +74,11 @@ function App() {
             ${!file
                 ? "bg-gray-400 cursor-not-allowed"
                 : "bg-green-500 hover:bg-green-600 cursor-pointer"
-              }`}
-          >
+              }`}>
             {loading ? "Predicting..." : "Predict"}
           </button>
-
         </div>
 
-        {/* Preview */}
         {preview && (
           <div className="flex justify-center mt-8">
             <img
